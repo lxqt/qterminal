@@ -45,14 +45,11 @@ Properties::Properties(const QString& filename)
     //qDebug("Properties constructor called");
 
     m_watcher = new QFileSystemWatcher();
-    m_watcher->addPath(m_settings->fileName());
-    QObject::connect(m_watcher, &QFileSystemWatcher::fileChanged, [this](const QString &path) {
+    QObject::connect(m_watcher, &QFileSystemWatcher::fileChanged, [this] {
         if (m_settings)
         {
             m_settings->sync();
             loadSettings();
-            if (!m_watcher->files().contains(path))
-                m_watcher->addPath(path);
         }
     });
 }
@@ -77,6 +74,11 @@ QFont Properties::defaultFont()
 
 void Properties::loadSettings()
 {
+    // Startup migration can create the file; atomic replacements remove its watch.
+    const QString path = m_settings->fileName();
+    if (!m_watcher->files().contains(path))
+        m_watcher->addPath(path);
+
     guiStyle = m_settings->value(QLatin1String("guiStyle"), QString()).toString();
     if (!guiStyle.isNull())
         QApplication::setStyle(guiStyle);
