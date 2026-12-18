@@ -956,7 +956,7 @@ Lai noņemtu/atspējotu saīsni, 2. solī nospiediet tikai modificētājtaustiņ
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1229"/>
         <source>You can specify your own bookmarks file location. It allows easy bookmark sharing with tools like OwnCloud or Dropbox.</source>
-        <translation>Varat norādīt savu grāmatzīmju datnes atrašanās vietu. Tas ļauj ērti koplietot grāmatzīmes ar tādiem rīkiem kā OwnCloud vai Dropbox.</translation>
+        <translation>Varat norādīt savu grāmatzīmju datnes atrašanās vietu. Tas ļauj ērti kopīgot grāmatzīmes ar tādiem rīkiem kā OwnCloud vai Dropbox.</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="163"/>
