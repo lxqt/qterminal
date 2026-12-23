@@ -108,7 +108,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="320"/>
         <source>Toggle Subterminal &amp;Maximized</source>
-        <translation type="unfinished"></translation>
+        <translation>Commuta el subterminal &amp;maximitzat</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="322"/>
@@ -173,7 +173,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="364"/>
         <source>View history in editor</source>
-        <translation type="unfinished"></translation>
+        <translation>Visualitza l&apos;historial a l&apos;editor</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="372"/>
@@ -305,17 +305,17 @@
     <message>
         <location filename="../mainwindow.cpp" line="544"/>
         <source>&amp;Block</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Bloca</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="545"/>
         <source>&amp;Underline</source>
-        <translation type="unfinished"></translation>
+        <translation>S&amp;ubratlla</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="546"/>
         <source>&amp;I-Beam</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Biga en I</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="563"/>
@@ -370,12 +370,12 @@
     <message>
         <location filename="../mainwindow.cpp" line="877"/>
         <source>No editor available</source>
-        <translation type="unfinished"></translation>
+        <translation>No hi ha cap editor disponible.</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="879"/>
         <source>Please either set the $VISUAL environment or configure an editor command in the preferences.</source>
-        <translation type="unfinished"></translation>
+        <translation>Si us plau, definiu la variable d&apos;entorn $VISUAL o configureu una ordre d&apos;editor a les preferències.</translation>
     </message>
 </context>
 <context>
@@ -706,32 +706,32 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="359"/>
         <source>Fill</source>
-        <translation type="unfinished"></translation>
+        <translation>Omple</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="364"/>
         <source>Tiled</source>
-        <translation type="unfinished"></translation>
+        <translation>Mosaic</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="369"/>
         <source>Top Left</source>
-        <translation type="unfinished"></translation>
+        <translation>A dalt a l&apos;esquerra</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="374"/>
         <source>Top Right</source>
-        <translation type="unfinished"></translation>
+        <translation>A dalt a la dreta</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="379"/>
         <source>Bottom Left</source>
-        <translation type="unfinished"></translation>
+        <translation>A baix a l&apos;esquerra</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="384"/>
         <source>Bottom Right</source>
-        <translation type="unfinished"></translation>
+        <translation>A baixa a la dreta</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="443"/>
@@ -796,32 +796,32 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="848"/>
         <source>Allow applications to embed clickable hyperlinks using the OSC-8 terminal sequence</source>
-        <translation type="unfinished"></translation>
+        <translation>Permet a les aplicacions encastar enllaços clicables mitjançant la seqüència de terminal OSC-8</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="851"/>
         <source>Enable OSC-8 hyperlinks</source>
-        <translation type="unfinished"></translation>
+        <translation>Habilita els hipervincles OSC-8</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="858"/>
         <source>Show the destination URL when hovering over a link</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra l&apos;URL de destinació en passar el cursor per sobre d&apos;un enllaç</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="861"/>
         <source>Show link destination on hover</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra la destinació de l&apos;enllaç en passar-hi el cursor</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="868"/>
         <source>When enabled, links open only with Ctrl+Click or from the context menu. When disabled, a plain click opens the link.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quan està activat, els enllaços només s&apos;obren amb Ctrl+clic o des del menú contextual. Quan està desactivat, un simple clic obre l&apos;enllaç.</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="871"/>
         <source>Open links with Ctrl+Click</source>
-        <translation type="unfinished"></translation>
+        <translation>Obre els enllaços amb Ctrl+Clic</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="878"/>
@@ -831,12 +831,12 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="885"/>
         <source>Notify when output stops in minimized windows</source>
-        <translation type="unfinished"></translation>
+        <translation>Notifica quan s&apos;aturi la sortida a les finestres minimitzades</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="909"/>
         <source>Visual bell</source>
-        <translation type="unfinished"></translation>
+        <translation>Campana visual</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="916"/>
@@ -848,12 +848,14 @@
         <source>This command will be run with an argument containing the file name of a tempfile containing the scrollback history
 Defaults to $VISUAL
                  </source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta ordre s&apos;executarà amb un argument que conté el nom d&apos;un fitxer temporal on es desa l&apos;historial de desplaçament.
+Per defecte, usa $VISUAL.
+                 </translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="964"/>
         <source>History viewer command</source>
-        <translation type="unfinished"></translation>
+        <translation>Ordre del visualitzador de l&apos;historial</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1007"/>
@@ -929,7 +931,7 @@ Per eliminar/desactivar una drecera, al punt 2, premeu només un modificador (co
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1172"/>
         <source>Lock shortcut:</source>
-        <translation type="unfinished"></translation>
+        <translation>Drecera de blocatge:</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1239"/>
@@ -1060,17 +1062,17 @@ Esteu segur que el voleu sobreescriure?</translation>
     <message>
         <location filename="../propertiesdialog.cpp" line="182"/>
         <source>Block</source>
-        <translation type="unfinished"></translation>
+        <translation>Bloc</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="182"/>
         <source>Underline</source>
-        <translation type="unfinished"></translation>
+        <translation>Subratlla</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="182"/>
         <source>I-Beam</source>
-        <translation type="unfinished"></translation>
+        <translation>Biga en I</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="477"/>
@@ -1145,7 +1147,7 @@ Esteu segur que el voleu sobreescriure?</translation>
     <message>
         <location filename="../termwidget.cpp" line="580"/>
         <source>Output ended</source>
-        <translation type="unfinished"></translation>
+        <translation>La sortida ha acabat</translation>
     </message>
 </context>
 <context>
