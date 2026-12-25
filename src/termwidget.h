@@ -39,7 +39,7 @@ class TermWidgetImpl : public QTermWidget
 
     public:
 
-        TermWidgetImpl(TerminalConfig &cfg, QWidget * parent=nullptr);
+        TermWidgetImpl(TerminalConfig &cfg, QWidget* parent = nullptr);
         virtual ~TermWidgetImpl();
         void propertiesChanged();
         void setupPassiveTty();
@@ -57,7 +57,7 @@ class TermWidgetImpl : public QTermWidget
         void zoomOut();
         void zoomReset();
         void customContextMenuCall(const QPoint & pos);
-        void setSize(const QSize &size) Q_DECL_OVERRIDE;
+        void setSize(const QSize &size) override;
 
     protected:
         void showEvent(QShowEvent *event);
@@ -80,14 +80,14 @@ class TermWidget : public QWidget, public DBusAddressable
 {
     Q_OBJECT
 
-    TermWidgetImpl * m_term;
-    QVBoxLayout * m_layout;
+    TermWidgetImpl* m_term;
+    QVBoxLayout* m_layout;
     QColor m_border;
     QElapsedTimer m_activityClock;
     uint m_silenceNotification;
 
     public:
-        TermWidget(TerminalConfig &cfg, const QString &dbus_id = QString(), QWidget * parent=nullptr);
+        TermWidget(TerminalConfig &cfg, const QString &dbus_id = QString(), QWidget* parent = nullptr);
 
         void propertiesChanged();
         QStringList availableKeyBindings() { return m_term->availableKeyBindings(); }
