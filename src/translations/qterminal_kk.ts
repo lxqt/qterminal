@@ -15,7 +15,7 @@
         <location filename="../forms/fontdialog.ui" line="14"/>
         <location filename="../forms/fontdialog.ui" line="73"/>
         <source>Select Terminal Font</source>
-        <translation>Терминал қарібін таңдаңыз</translation>
+        <translation>Терминал қарібін таңдау</translation>
     </message>
     <message>
         <location filename="../forms/fontdialog.ui" line="32"/>
@@ -30,7 +30,7 @@
     <message>
         <location filename="../forms/fontdialog.ui" line="59"/>
         <source>Preview</source>
-        <translation>Алдын-ала қарау</translation>
+        <translation>Алдын ала қарау</translation>
     </message>
 </context>
 <context>
@@ -43,7 +43,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="222"/>
         <source>Press &quot;%1&quot; to see the terminal.</source>
-        <translation>Терминалды көру үшін &quot;%1&quot; басыңыз.</translation>
+        <translation>Терминалды көрсету үшін «%1» тіркесімін басыңыз.</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="276"/>
@@ -63,7 +63,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="291"/>
         <source>Move Tab &amp;Right</source>
-        <translation>Бетті &amp;оңға жыжыту</translation>
+        <translation>Бетті &amp;оңға жылжыту</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="269"/>
@@ -73,7 +73,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="202"/>
         <source>Keep window open when it loses focus</source>
-        <translation>Фокусты жоғалтқан кезде терезені ашық қалдыру</translation>
+        <translation>Фокус жоғалғанда терезені ашық қалдыру</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="282"/>
@@ -98,22 +98,22 @@
     <message>
         <location filename="../mainwindow.cpp" line="310"/>
         <source>Split &amp;View Top-Bottom</source>
-        <translation>Көріністі жоғары-төмен &amp;бөлу</translation>
+        <translation>Көріністі үстіңгі және астыңғы бөліктерге &amp;бөлу</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="313"/>
         <source>Split Vie&amp;w Left-Right</source>
-        <translation>Көріністі солға-оңға бө&amp;лу</translation>
+        <translation>Көріністі сол және оң жақ бөліктерге &amp;бөлу</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="320"/>
         <source>Toggle Subterminal &amp;Maximized</source>
-        <translation>Ішкі терминалды &amp;максималды ету</translation>
+        <translation>Қосалқы терминалды &amp;жаю немесе бастапқы өлшеміне қайтару</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="322"/>
         <source>&amp;Close Subterminal</source>
-        <translation>Ішкі терминалды ж&amp;абу</translation>
+        <translation>Қосалқы терминалды &amp;жабу</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="325"/>
@@ -138,7 +138,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="341"/>
         <source>Copy &amp;Selection</source>
-        <translation>Таңдалғанды &amp;көшіру</translation>
+        <translation>Таңдалған мәтінді &amp;көшіру</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="344"/>
@@ -148,7 +148,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="347"/>
         <source>Paste S&amp;election</source>
-        <translation>Таңдалғанды &amp;кірістіру</translation>
+        <translation>Таңдалған мәтінді &amp;кірістіру</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="350"/>
@@ -168,32 +168,32 @@
     <message>
         <location filename="../mainwindow.cpp" line="361"/>
         <source>&amp;Find...</source>
-        <translation>&amp;Табу...</translation>
+        <translation>І&amp;здеу...</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="364"/>
         <source>View history in editor</source>
-        <translation>Тарихты түзеткіште қарау</translation>
+        <translation>Тарихты мәтіндік түзеткіште қарау</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="372"/>
         <source>&amp;Save Session</source>
-        <translation>Сессияны &amp;сақтау</translation>
+        <translation>Сеансты &amp;сақтау</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="378"/>
         <source>&amp;Load Session</source>
-        <translation>Сессияны &amp;жүктеу</translation>
+        <translation>Сеансты &amp;жүктеу</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="385"/>
         <source>&amp;Toggle Menu</source>
-        <translation>&amp;Мәзірді ауыстыру</translation>
+        <translation>&amp;Мәзірді көрсету/жасыру</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="390"/>
         <source>Rename session</source>
-        <translation>Сессия атын өзгерту</translation>
+        <translation>Сеанс атауын өзгерту</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="399"/>
@@ -203,7 +203,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="403"/>
         <source>New Tab From &amp;Preset</source>
-        <translation>Алдын ала орнатудан &amp;жаңа бет</translation>
+        <translation>Дайын баптаумен &amp;жаңа бет ашу</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="404"/>
@@ -253,7 +253,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="454"/>
         <source>&amp;Show Tab Bar</source>
-        <translation>&amp;Беттер панелін көрсету</translation>
+        <translation>&amp;Беттер жолағын көрсету</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="462"/>
@@ -263,17 +263,17 @@
     <message>
         <location filename="../mainwindow.cpp" line="468"/>
         <source>Toggle Bookmarks</source>
-        <translation>Бетбелгілерді ауыстырып қосу</translation>
+        <translation>Бетбелгілерді көрсету/жасыру</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="476"/>
         <source>&amp;Bottom</source>
-        <translation>&amp;Төмен</translation>
+        <translation>&amp;Төменгі жақ</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="477"/>
         <source>&amp;Top</source>
-        <translation>&amp;Жоғары</translation>
+        <translation>&amp;Жоғарғы жақ</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="478"/>
@@ -295,7 +295,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="513"/>
         <source>&amp;None</source>
-        <translation>&amp;Ешқандай</translation>
+        <translation>&amp;Жоқ</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="531"/>
@@ -315,7 +315,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="546"/>
         <source>&amp;I-Beam</source>
-        <translation>&amp;I-тәрізді</translation>
+        <translation>&amp;I тәрізді</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="563"/>
@@ -335,7 +335,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="671"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Шығуды растайсыз ба?</translation>
+        <translation>Шығу керек пе?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="716"/>
@@ -345,7 +345,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="718"/>
         <source>A lightweight and powerful multiplatform terminal emulator</source>
-        <translation>Жеңіл және қуатты көпплатформалы терминал эмуляторы</translation>
+        <translation>Әртүрлі платформаларға арналған жеңіл әрі қуатты терминал эмуляторы</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="720"/>
@@ -370,12 +370,12 @@
     <message>
         <location filename="../mainwindow.cpp" line="877"/>
         <source>No editor available</source>
-        <translation>Қолжетімді түзеткіш жоқ</translation>
+        <translation>Мәтіндік түзеткіш қолжетімді емес</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="879"/>
         <source>Please either set the $VISUAL environment or configure an editor command in the preferences.</source>
-        <translation>$VISUAL ортасын орнатыңыз немесе баптауларда түзеткіш командасын баптаңыз.</translation>
+        <translation>$VISUAL орта айнымалысын орнатыңыз немесе баптауларда мәтіндік түзеткіш командасын көрсетіңіз.</translation>
     </message>
 </context>
 <context>
@@ -394,17 +394,17 @@
         <location filename="../forms/propertiesdialog.ui" line="38"/>
         <location filename="../forms/propertiesdialog.ui" line="735"/>
         <source>Behavior</source>
-        <translation>Мінез-құлқы</translation>
+        <translation>Әрекет етуі</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="47"/>
         <source>Shortcuts</source>
-        <translation>Жарлықтар</translation>
+        <translation>Пернелер тіркесімдері</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="56"/>
         <source>Dropdown</source>
-        <translation>Төмен түсетін тізім</translation>
+        <translation>Ашылмалы терминал</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="65"/>
@@ -414,7 +414,7 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="570"/>
         <source>Hide tab bar with only one tab</source>
-        <translation>Тек бір бет болғанда беттер панелін жасыру</translation>
+        <translation>Бір ғана бет болса, беттер жолағын жасыру</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="173"/>
@@ -429,7 +429,7 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="392"/>
         <source>Start with preset:</source>
-        <translation>Келесі алдын ала орнатумен бастау:</translation>
+        <translation>Іске қосылғанда қолданылатын дайын баптау:</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="279"/>
@@ -439,17 +439,17 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="403"/>
         <source>None (single terminal)</source>
-        <translation>Жоқ (жалғыз терминал)</translation>
+        <translation>Жоқ (бір терминал)</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="408"/>
         <source>2 terminals horizontally</source>
-        <translation>2 терминал горизонталды</translation>
+        <translation>Горизонталды орналасқан 2 терминал</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="413"/>
         <source>2 terminals vertically</source>
-        <translation>2 терминал вертикалды</translation>
+        <translation>Вертикалды орналасқан 2 терминал</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="418"/>
@@ -494,7 +494,7 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="262"/>
         <source>Enable bi-directional text support</source>
-        <translation>Екі бағытты мәтін қолдауын іске қосу</translation>
+        <translation>Екі бағытта жазылатын мәтінге қолдау көрсету</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="305"/>
@@ -514,13 +514,13 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="577"/>
         <source>Fixed tab width:</source>
-        <translation>Беттің бекітілген ені:</translation>
+        <translation>Беттің тұрақты ені:</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="436"/>
         <location filename="../forms/propertiesdialog.ui" line="587"/>
         <source>px</source>
-        <translation>px</translation>
+        <translation>пикс</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="550"/>
@@ -530,7 +530,7 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="426"/>
         <source>Terminal margin</source>
-        <translation>Терминал жиегі</translation>
+        <translation>Терминал шегінісі</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="272"/>
@@ -545,7 +545,7 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="536"/>
         <source>No menu bar accelerator</source>
-        <translation>Мәзір жолағының акселераторы жоқ</translation>
+        <translation>Мәзір жолағының акселераторларын сөндіру</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="974"/>
@@ -560,12 +560,12 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="834"/>
         <source>Confirm multiline paste</source>
-        <translation>Көпжолды кірістіруді растау</translation>
+        <translation>Көп жолды мәтінді кірістіруді растау</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="841"/>
         <source>Trim trailing newlines in pasted text</source>
-        <translation>Кірістірілген мәтіндегі соңғы жаңа жол таңбаларын алып тастау</translation>
+        <translation>Кірістірілетін мәтіннің соңындағы жаңа жол таңбаларын алып тастау</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="892"/>
@@ -590,7 +590,7 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="741"/>
         <source>History size (in lines)</source>
-        <translation>Тарих өлшемі (жолдармен)</translation>
+        <translation>Тарихтағы жол саны</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="923"/>
@@ -600,7 +600,7 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="623"/>
         <source>Start with this size:</source>
-        <translation>Мына өлшеммен бастау:</translation>
+        <translation>Іске қосылғандағы өлшемі:</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="326"/>
@@ -635,33 +635,33 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="269"/>
         <source>Specify whether box drawing characters should be drawn by QTerminal internally or left to underlying font rendering libraries.</source>
-        <translation>Псевдографика таңбаларын QTerminal іштей сызу керек пе немесе негізгі қаріпті өңдеу кітапханаларына қалдыру керек пе екенін көрсетіңіз.</translation>
+        <translation>Псевдографика таңбаларын QTerminal өзі сыза ма, әлде оларды қаріпті бейнелеу кітапханалары өңдей ме, соны таңдаңыз.</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="245"/>
         <source>Toggles usage of bold font face for rendering intense colors</source>
-        <translation>Қанық түстерді көрсету үшін жуан қаріпті қолдануды ауыстыру</translation>
+        <translation>Қанық түстерді бейнелеуге қалың қаріптің қолданылуын ауыстырады</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="248"/>
         <source>Use bold font face for intense colors</source>
-        <translation>Қанық түстер үшін жуан қаріп түрін қолдану</translation>
+        <translation>Қанық түстерге қалың қаріпті қолдану</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="543"/>
         <source>&amp;Hide Window Borders</source>
-        <translation>Терезе жиектерін жас&amp;ыру</translation>
+        <translation>Терезе жиектерін &amp;жасыру</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="983"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Which behavior to emulate. Note that this does not have to match your operating system.&lt;/p&gt;&lt;p&gt;If you are not sure, use the &lt;span style=&quot; font-weight:600;&quot;&gt;default&lt;/span&gt; emulation.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Қай мінез-құлықты эмуляциялау керек. Бұл сіздің операциялық жүйеңізге сәйкес келуі міндетті емес екенін ескеріңіз.&lt;/p&gt;&lt;p&gt;Егер сенімді болмасаңыз, &lt;span style=&quot; font-weight:600;&quot;&gt;әдепкі&lt;/span&gt; эмуляцияны қолданыңыз.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Эмуляцияланатын терминал режимін таңдаңыз. Бұл режимді операциялық жүйеге тәуелсіз таңдауға болады.&lt;/p&gt;&lt;p&gt;Қай режимді таңдарыңызды білмесеңіз, &lt;span style=&quot; font-weight:600;&quot;&gt;әдепкі&lt;/span&gt; эмуляцияны қолданыңыз.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="630"/>
         <location filename="../forms/propertiesdialog.ui" line="644"/>
         <source> px</source>
-        <translation> px</translation>
+        <translation> пикс</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="651"/>
@@ -671,12 +671,12 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="902"/>
         <source>Open new tab to the right of the active tab</source>
-        <translation>Жаңа бетті белсенді беттің оң жағынан ашу</translation>
+        <translation>Жаңа бетті белсенді беттің оң жағында ашу</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="899"/>
         <source>If unchecked the new tab will be opened as the rightmost tab</source>
-        <translation>Егер белгіленбесе, жаңа бет ең шеткі оң жақ бет ретінде ашылады</translation>
+        <translation>Бұл баптау сөндірулі болса, жаңа бет ең оң жақта ашылады</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="560"/>
@@ -686,7 +686,7 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="827"/>
         <source>Forcefully disable bracketed paste mode</source>
-        <translation>Жақшаланған кірістіру режимін мәжбүрлі түрде сөндіру</translation>
+        <translation>Жақшалы кірістіру режимін мәжбүрлеп сөндіру</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="781"/>
@@ -711,7 +711,7 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="364"/>
         <source>Tiled</source>
-        <translation>Плитка</translation>
+        <translation>Қатарлап толтыру</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="369"/>
@@ -741,12 +741,12 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="449"/>
         <source>Draw a border</source>
-        <translation>Жиекті салу</translation>
+        <translation>Жиек сызу</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="456"/>
         <source>Set the current terminal on mouseover</source>
-        <translation>Тышқанды үстіне апарғанда ағымдағы терминалды орнату</translation>
+        <translation>Курсор қай терминалдың үстінде тұрса, соны белсенді ету</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="463"/>
@@ -761,12 +761,12 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="611"/>
         <source>Save State when closing</source>
-        <translation>Жабу кезінде күйді сақтау</translation>
+        <translation>Жапқанда күйін сақтау</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="788"/>
         <source>When selecting text by word, consider these characters as part of words in addition to alphanumeric characters</source>
-        <translation>Мәтінді сөз бойынша таңдаған кезде, әріптік-цифрлық таңбаларға қоса бұл таңбаларды да сөздің бөлігі ретінде қарастыру</translation>
+        <translation>Мәтінді сөз бойынша таңдағанда, әріптер мен цифрларға қоса мына таңбаларды да сөздің бөлігі деп санау</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="791"/>
@@ -786,17 +786,17 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="808"/>
         <source> sec</source>
-        <translation> сек</translation>
+        <translation> с</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="824"/>
         <source>Bracketed paste mode is useful for pasting multiline strings.</source>
-        <translation>Жақшаланған кірістіру режимі көп жолды жолдарды кірістіру үшін пайдалы.</translation>
+        <translation>Жақшалы кірістіру режимі көп жолды мәтінді кірістіруге ыңғайлы.</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="848"/>
         <source>Allow applications to embed clickable hyperlinks using the OSC-8 terminal sequence</source>
-        <translation>Қолданбаларға OSC-8 терминалдық тізбегін пайдаланып, шертілетін гиперсілтемелерді ендіруге рұқсат ету</translation>
+        <translation>Қолданбаларға OSC-8 терминал тізбегі арқылы шертілетін гиперсілтемелерді кірістіруге рұқсат ету</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="851"/>
@@ -806,37 +806,37 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="858"/>
         <source>Show the destination URL when hovering over a link</source>
-        <translation>Сілтеме үстіне апарған кезде мақсатты орынның URL адресін көрсету</translation>
+        <translation>Курсорды сілтеменің үстіне апарғанда сілтеме ашатын URL мекенжайын көрсету</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="861"/>
         <source>Show link destination on hover</source>
-        <translation>Сілтеме үстіне апарғанда мақсатты орналасуды көрсету</translation>
+        <translation>Курсор сілтеменің үстінде тұрғанда оның мекенжайын көрсету</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="868"/>
         <source>When enabled, links open only with Ctrl+Click or from the context menu. When disabled, a plain click opens the link.</source>
-        <translation>Іске қосылған кезде сілтемелер тек Ctrl+шерту арқылы немесе контекст мәзірінен ашылады. Сөндірілген кезде жай шерту сілтемені ашады.</translation>
+        <translation>Баптау қосулы болса, сілтемелер Ctrl пернесін басып шерткенде немесе контекстік мәзірден ғана ашылады. Баптау сөндірулі болса, сілтеме бір шерткенде ашылады.</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="871"/>
         <source>Open links with Ctrl+Click</source>
-        <translation>Сілтемелерді Ctrl+шерту арқылы ашу</translation>
+        <translation>Сілтемелерді Ctrl пернесін басып шерту арқылы ашу</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="878"/>
         <source>Prompt on closing with a running process</source>
-        <translation>Процесс орындалып жатқанда жабу туралы сұрау</translation>
+        <translation>Процесс орындалып жатса, жабуды растауды сұрау</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="885"/>
         <source>Notify when output stops in minimized windows</source>
-        <translation>Қайырылған терезелерде шығыс тоқтаған кезде хабарлау</translation>
+        <translation>Қайырылған терезеде шығыс тоқтағанда хабарлау</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="909"/>
         <source>Visual bell</source>
-        <translation>Визуалды дабыл</translation>
+        <translation>Көрінетін сигнал</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="916"/>
@@ -848,7 +848,7 @@
         <source>This command will be run with an argument containing the file name of a tempfile containing the scrollback history
 Defaults to $VISUAL
                  </source>
-        <translation>Бұл команда айналдыру тарихын қамтитын уақытша файлдың аты көрсетілген аргументпен орындалады
+        <translation>Командаға аргумент ретінде терминал тарихы сақталған уақытша файлдың атауы беріледі
 Әдепкі мәні: $VISUAL
                  </translation>
     </message>
@@ -865,17 +865,17 @@ Defaults to $VISUAL
 3. Click on a Shortcut or press Enter
 
 To remove/disable a Shortcut, at point 2 press only a modifier (like Shift)</source>
-        <translation>Жарлықты түзету үшін:
-1. Оның пернесін екі рет шертіңіз
-2. Қажетті комбинацияны басып, жіберіңіз
-3. Жарлықты шертіңіз немесе Enter басыңыз
+        <translation>Пернелер тіркесімін түзету үшін:
+1. Тіркесімнің «Перне» өрісін екі рет шертіңіз
+2. Қажетті пернелер тіркесімін басып, босатыңыз
+3. Тіркесімді шертіңіз немесе Enter пернесін басыңыз
 
-Жарлықты өшіру/сөндіру үшін 2-ші қадамда тек модификаторды (мысалы, Shift) басыңыз</translation>
+Тіркесімді алып тастау не сөндіру үшін 2-қадамда тек модификатор пернесін (мысалы, Shift) басыңыз</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1037"/>
         <source>Shortcut</source>
-        <translation>Жарлық</translation>
+        <translation>Пернелер тіркесімі</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1042"/>
@@ -890,12 +890,12 @@ To remove/disable a Shortcut, at point 2 press only a modifier (like Shift)</sou
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1061"/>
         <source>A lock button is shown on horizontal tab bar</source>
-        <translation>Горизонталды беттер панелінде құлыптау батырмасы көрсетіледі</translation>
+        <translation>Горизонталды беттер жолағында құлыптау батырмасы көрсетіледі</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1064"/>
         <source>Keep window open when it loses focus</source>
-        <translation>Фокусты жоғалтқан кезде терезені ашық қалдыру</translation>
+        <translation>Фокус жоғалғанда терезені ашық қалдыру</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1071"/>
@@ -921,22 +921,22 @@ To remove/disable a Shortcut, at point 2 press only a modifier (like Shift)</sou
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1135"/>
         <source>Shortcut:</source>
-        <translation>Жарлық:</translation>
+        <translation>Пернелер тіркесімі:</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1144"/>
         <source>Note: On Wayland, the shortcut has to be added in the compositor settings for &apos;qterminal -d&apos;.</source>
-        <translation>Ескертпе: Wayland жүйесінде &apos;qterminal -d&apos; үшін жарлықты композитор баптауларында қосу керек.</translation>
+        <translation>Ескертпе: Wayland ортасында «qterminal -d» командасының пернелер тіркесімін композитор баптауларынан қосу керек.</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1172"/>
         <source>Lock shortcut:</source>
-        <translation>Құлыптау жарлығы:</translation>
+        <translation>Құлыптау пернелер тіркесімі:</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1239"/>
         <source>Edit bookmark file contents</source>
-        <translation>Бетбелгі файлының мазмұнын түзету</translation>
+        <translation>Бетбелгілер файлының мазмұнын түзету</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1198"/>
@@ -946,17 +946,17 @@ To remove/disable a Shortcut, at point 2 press only a modifier (like Shift)</sou
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1207"/>
         <source>Bookmark file</source>
-        <translation>Бетбелгі файлы</translation>
+        <translation>Бетбелгілер файлы</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1220"/>
         <source>Find...</source>
-        <translation>Табу...</translation>
+        <translation>Іздеу...</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1229"/>
         <source>You can specify your own bookmarks file location. It allows easy bookmark sharing with tools like OwnCloud or Dropbox.</source>
-        <translation>Сіз өзіңіздің бетбелгілер файлының орналасуын көрсете аласыз. Бұл OwnCloud немесе Dropbox сияқты саймандар арқылы бетбелгілермен оңай бөлісуге мүмкіндік береді.</translation>
+        <translation>Бетбелгілер файлының орнын өзіңіз көрсете аласыз. Бұл бетбелгілерді ownCloud не Dropbox сияқты құралдар арқылы оңай бөлісуге мүмкіндік береді.</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="163"/>
@@ -988,7 +988,7 @@ To remove/disable a Shortcut, at point 2 press only a modifier (like Shift)</sou
     <message>
         <location filename="../propertiesdialog.cpp" line="204"/>
         <source>No move</source>
-        <translation>Жылжыту жоқ</translation>
+        <translation>Орнын өзгертпеу</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="204"/>
@@ -1034,14 +1034,14 @@ To remove/disable a Shortcut, at point 2 press only a modifier (like Shift)</sou
     <message>
         <location filename="../propertiesdialog.cpp" line="682"/>
         <source>Do you want to overwrite this bookmarks file?</source>
-        <translation>Бұл бетбелгілер файлын үстінен жазуды қалайсыз ба?</translation>
+        <translation>Бетбелгілер файлының үстінен жазу керек пе?</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="686"/>
         <source>The name of bookmarks file does not end with &apos;.xml&apos;.
 Are you sure that you want to overwrite it?</source>
-        <translation>Бетбелгілер файлының атауы &apos;.xml&apos; жұрнағымен аяқталмайды.
-Оны үстінен жазуға сенімдісіз бе?</translation>
+        <translation>Бетбелгілер файлының атауы «.xml» кеңейтілімімен аяқталмайды.
+Файлдың үстінен жазу керек пе?</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="694"/>
@@ -1057,7 +1057,7 @@ Are you sure that you want to overwrite it?</source>
         <location filename="../propertiesdialog.cpp" line="221"/>
         <location filename="../propertiesdialog.cpp" line="353"/>
         <source>System Default</source>
-        <translation>Жүйелік әдепкі</translation>
+        <translation>Жүйенің әдепкі баптауы</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="182"/>
@@ -1072,7 +1072,7 @@ Are you sure that you want to overwrite it?</source>
     <message>
         <location filename="../propertiesdialog.cpp" line="182"/>
         <source>I-Beam</source>
-        <translation>I-тәрізді</translation>
+        <translation>I тәрізді</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="477"/>
@@ -1094,17 +1094,17 @@ Are you sure that you want to overwrite it?</source>
         <location filename="../tabwidget.cpp" line="86"/>
         <location filename="../tabwidget.cpp" line="296"/>
         <source>Shell No. %1</source>
-        <translation>№ %1 қоршам</translation>
+        <translation>№%1 қоршам</translation>
     </message>
     <message>
         <location filename="../tabwidget.cpp" line="155"/>
         <source>Close Subterminal</source>
-        <translation>Ішкі терминалды жабу</translation>
+        <translation>Қосалқы терминалды жабу</translation>
     </message>
     <message>
         <location filename="../tabwidget.cpp" line="155"/>
         <source>Are you sure you want to close this subterminal?</source>
-        <translation>Бұл ішкі терминалды жабуға сенімдісіз бе?</translation>
+        <translation>Бұл қосалқы терминалды жабу керек пе?</translation>
     </message>
     <message>
         <location filename="../tabwidget.cpp" line="270"/>
@@ -1119,12 +1119,12 @@ Are you sure that you want to overwrite it?</source>
     <message>
         <location filename="../tabwidget.cpp" line="285"/>
         <source>Select new tab title color</source>
-        <translation>Бет тақырыбының жаңа түсін таңдау</translation>
+        <translation>Бет атауының жаңа түсін таңдау</translation>
     </message>
     <message>
         <location filename="../tabwidget.cpp" line="314"/>
         <source>Close session</source>
-        <translation>Сессияны жабу</translation>
+        <translation>Сеансты жабу</translation>
     </message>
     <message>
         <location filename="../tabwidget.cpp" line="316"/>
@@ -1139,7 +1139,7 @@ Are you sure that you want to overwrite it?</source>
     <message>
         <location filename="../tabwidget.cpp" line="398"/>
         <source>Are you sure you want to close this tab?</source>
-        <translation>Бұл бетті жабуға сенімдісіз бе?</translation>
+        <translation>Бұл бетті жабу керек пе?</translation>
     </message>
 </context>
 <context>
@@ -1155,12 +1155,12 @@ Are you sure that you want to overwrite it?</source>
     <message>
         <location filename="../termwidgetholder.cpp" line="77"/>
         <source>Load Session</source>
-        <translation>Сессияны жүктеу</translation>
+        <translation>Сеансты жүктеу</translation>
     </message>
     <message>
         <location filename="../termwidgetholder.cpp" line="78"/>
         <source>List of saved sessions:</source>
-        <translation>Сақталған сессиялар тізімі:</translation>
+        <translation>Сақталған сеанстар тізімі:</translation>
     </message>
 </context>
 <context>
@@ -1173,7 +1173,7 @@ Are you sure that you want to overwrite it?</source>
     <message>
         <location filename="../forms/qterminal.ui" line="54"/>
         <source>&amp;Session</source>
-        <translation>С&amp;ессия</translation>
+        <translation>С&amp;еанс</translation>
     </message>
     <message>
         <location filename="../forms/qterminal.ui" line="62"/>
