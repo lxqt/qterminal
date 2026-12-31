@@ -806,12 +806,12 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="858"/>
         <source>Show the destination URL when hovering over a link</source>
-        <translation>Uzvirzot peli uz saites, rādīt tās mērķa URL</translation>
+        <translation>Uzvirzot peli uz saites, rādīt tās galamērķa URL</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="861"/>
         <source>Show link destination on hover</source>
-        <translation>Uzvirzot rādīt saites mērķi</translation>
+        <translation>Uzvirzot rādīt saites galamērķi</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="868"/>

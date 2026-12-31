@@ -340,7 +340,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="546"/>
         <source>&amp;I-Beam</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;amp;I-Kiriş</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="671"/>
@@ -696,27 +696,27 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="364"/>
         <source>Tiled</source>
-        <translation type="unfinished"></translation>
+        <translation>Döşeli</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="369"/>
         <source>Top Left</source>
-        <translation type="unfinished"></translation>
+        <translation>Sol Üst</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="374"/>
         <source>Top Right</source>
-        <translation type="unfinished"></translation>
+        <translation>Sağ Üst</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="379"/>
         <source>Bottom Left</source>
-        <translation type="unfinished"></translation>
+        <translation>Sol Alt</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="384"/>
         <source>Bottom Right</source>
-        <translation type="unfinished"></translation>
+        <translation>Sağ Alt</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="443"/>
@@ -781,32 +781,32 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="848"/>
         <source>Allow applications to embed clickable hyperlinks using the OSC-8 terminal sequence</source>
-        <translation type="unfinished"></translation>
+        <translation>Uygulamaların, OSC-8 terminal dizisini kullanarak tıklanabilir köprüler eklemesine izin ver</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="851"/>
         <source>Enable OSC-8 hyperlinks</source>
-        <translation type="unfinished"></translation>
+        <translation>OSC-8 köprülerini etkinleştir</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="858"/>
         <source>Show the destination URL when hovering over a link</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir bağlantının üzerine fareyi getirdiğinizde hedef URL’yi göster</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="861"/>
         <source>Show link destination on hover</source>
-        <translation type="unfinished"></translation>
+        <translation>Fareyle üzerine gelindiğinde bağlantının hedefini göster</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="868"/>
         <source>When enabled, links open only with Ctrl+Click or from the context menu. When disabled, a plain click opens the link.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu özellik etkinleştirildiğinde, bağlantılar yalnızca Ctrl+Tıklama ile veya içerik menüsünden açılır. Devre dışı bırakıldığında ise, bağlantılar tek bir tıklama ile açılır.</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="871"/>
         <source>Open links with Ctrl+Click</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağlantıları Ctrl+Tıklama ile aç</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="878"/>
@@ -816,12 +816,12 @@
     <message>
         <location filename="../forms/propertiesdialog.ui" line="885"/>
         <source>Notify when output stops in minimized windows</source>
-        <translation type="unfinished"></translation>
+        <translation>Küçültülmüş pencerelerde çıktı durduğunda bildirim gönder</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="909"/>
         <source>Visual bell</source>
-        <translation type="unfinished"></translation>
+        <translation>Görsel zil</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="916"/>
@@ -833,12 +833,14 @@
         <source>This command will be run with an argument containing the file name of a tempfile containing the scrollback history
 Defaults to $VISUAL
                  </source>
-        <translation type="unfinished"></translation>
+        <translation>Bu komut, geri kaydırma geçmişini içeren geçici dosyanın adını içeren bir argümanla çalıştırılacaktır.
+Varsayılan değer $VISUAL’dır.
+                 </translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="964"/>
         <source>History viewer command</source>
-        <translation type="unfinished"></translation>
+        <translation>Geçmiş görüntüleyici komutu</translation>
     </message>
     <message>
         <location filename="../forms/propertiesdialog.ui" line="1007"/>
@@ -1060,12 +1062,12 @@ Are you sure that you want to overwrite it?</source>
     <message>
         <location filename="../propertiesdialog.cpp" line="182"/>
         <source>Block</source>
-        <translation type="unfinished"></translation>
+        <translation>Blok</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="182"/>
         <source>Underline</source>
-        <translation type="unfinished"></translation>
+        <translation>Altı Çizgili</translation>
     </message>
     <message>
         <location filename="../propertiesdialog.cpp" line="182"/>
@@ -1145,7 +1147,7 @@ Are you sure that you want to overwrite it?</source>
     <message>
         <location filename="../termwidget.cpp" line="580"/>
         <source>Output ended</source>
-        <translation type="unfinished"></translation>
+        <translation>Çıktı sona erdi</translation>
     </message>
 </context>
 <context>
