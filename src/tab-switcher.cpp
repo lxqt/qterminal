@@ -15,10 +15,10 @@ enum class AppRole {
 
 // -----------------------------------------------------------------------------------------------------------
 
-AppModel::AppModel(QObject* parent, TabWidget* tabs):
+AppModel::AppModel(QObject* parent, TabWidget* tabs) :
     QAbstractListModel(parent)
 {
-    for(QWidget* w: tabs->history()) {
+    for (QWidget* w : tabs->history()) {
         int index = w->property("tab_index").toInt();
         m_list.append({tabs->tabText(index), index});
     }
@@ -179,6 +179,3 @@ void TabSwitcher::closeEvent(QCloseEvent *)
     m_timer->stop();
     Q_EMIT activateTab(model()->data(model()->index(currentIndex().row(), 0), static_cast<int>(AppRole::Index)).value<int>());
 }
-
-// -----------------------------------------------------------------------------------------------------------
-

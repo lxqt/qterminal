@@ -353,13 +353,13 @@ void TermWidgetHolder::splitCollapse(TermWidget * term)
     term->setParent(nullptr);
     delete term;
 
-    QWidget *nextFocus = Q_NULLPTR;
+    QWidget *nextFocus = nullptr;
 
     // Collapse splitters containing a single element, excluding the top one.
     if (parent->count() == 1)
     {
         QSplitter *uselessSplitterParent = qobject_cast<QSplitter*>(parent->parent());
-        if (uselessSplitterParent != Q_NULLPTR) {
+        if (uselessSplitterParent != nullptr) {
             int idx = uselessSplitterParent->indexOf(parent);
             assert(idx != -1);
             QWidget *singleHeir = parent->widget(0);
