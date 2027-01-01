@@ -38,6 +38,8 @@
 #include "terminalconfig.h"
 #include "termwidget.h"
 
+using namespace Qt::Literals::StringLiterals;
+
 #define out
 
 const char* const short_options = "vhw:e:dp:i:s:";
@@ -210,7 +212,7 @@ int main(int argc, char *argv[])
 
     // icons
     /* setup our custom icon theme if there is no system theme (OS X, Windows) */
-    if (QIcon::themeName().isEmpty())
+    if (QIcon::themeName().isEmpty() || QIcon::themeName() == "hicolor"_L1)
         QIcon::setThemeName(QStringLiteral("QTerminal"));
 
     // translations
